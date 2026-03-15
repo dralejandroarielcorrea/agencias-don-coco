@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agencias Don Coco</title>
+  <meta name="description" content="Resultados de quiniela, Cocodato del día y agencias Don Coco en Mar del Plata." />
+  <meta name="theme-color" content="#111111" />
+  <link rel="manifest" href="/manifest.json" />
+  <style>
+    :root { --bg:#ffffff; --text:#111827; --muted:#6b7280; --line:#e5e7eb; --soft:#f9fafb; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family: Arial, Helvetica, sans-serif; color:var(--text); background:var(--bg); }
+    .wrap { max-width:1100px; margin:0 auto; padding:0 16px; }
+    header { position:sticky; top:0; background:rgba(255,255,255,.95); backdrop-filter: blur(8px); border-bottom:1px solid var(--line); z-index:10; }
+    header .wrap { display:flex; align-items:center; justify-content:space-between; padding:18px 16px; gap:12px; }
+    .brand small { color:var(--muted); letter-spacing:.15em; text-transform:uppercase; display:block; margin-bottom:4px; }
+    .brand h1 { margin:0; font-size:28px; }
+    .btn { display:inline-block; text-decoration:none; border:1px solid #d1d5db; color:var(--text); padding:12px 16px; border-radius:16px; font-weight:700; }
+    .btn.dark { background:#111827; color:#fff; border-color:#111827; }
+    .hero { padding:56px 0 36px; display:grid; grid-template-columns: 1.3fr 1fr; gap:24px; align-items:center; }
+    .badge { display:inline-block; padding:8px 12px; border:1px solid var(--line); border-radius:999px; font-size:14px; margin-bottom:12px; }
+    .hero h2 { font-size:48px; line-height:1.05; margin:0; }
+    .hero p { color:var(--muted); font-size:18px; line-height:1.6; }
+    .cta { display:flex; flex-wrap:wrap; gap:12px; margin-top:20px; }
+    .card { border:1px solid var(--line); border-radius:24px; padding:22px; box-shadow:0 1px 8px rgba(0,0,0,.04); background:#fff; }
+    .grid { display:grid; gap:16px; }
+    .hero-side { display:grid; gap:16px; }
+    .results { background:var(--soft); border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:42px 0; }
+    .results-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .section { padding:42px 0; }
+    .agency-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .pill { display:inline-block; padding:8px 12px; border-radius:999px; border:1px solid #d1d5db; margin:4px 6px 0 0; font-weight:700; }
+    iframe { width:100%; height:360px; border:0; border-radius:24px; }
+    .muted { color:var(--muted); }
+    .footer { padding:20px 0 40px; color:var(--muted); font-size:14px; }
+    .install-box { display:none; position:fixed; left:16px; right:16px; bottom:16px; background:#111827; color:#fff; padding:14px 16px; border-radius:18px; z-index:20; }
+    .install-box button { margin-left:10px; border:0; padding:10px 12px; border-radius:12px; font-weight:700; }
+    @media (max-width:900px){
+      .hero { grid-template-columns:1fr; }
+      .results-grid, .agency-grid { grid-template-columns:1fr 1fr; }
+      .hero h2 { font-size:36px; }
+    }
+    @media (max-width:640px){
+      .results-grid, .agency-grid { grid-template-columns:1fr; }
+      header .wrap { flex-direction:column; align-items:flex-start; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <small>Agencias oficiales</small>
+      <h1>Agencias Don Coco</h1>
+    </div>
+    <a class="btn" href="#agencias">Nuestras agencias</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="badge">Resultados, estadísticas y Cocodato del día</div>
+      <h2>Tu portal de quiniela para ver resultados y pedir el Cocodato.</h2>
+      <p>Agencias Don Coco en Mar del Plata. Resultados destacados, números atrasados, tres cifras y contacto directo por WhatsApp con cada sucursal.</p>
+      <div class="cta">
+        <a class="btn dark" href="https://wa.me/5492236903794?text=Hola!%20Quiero%20recibir%20el%20Cocodato%20y%20los%20datos%20de%20hoy.">WhatsApp Córdoba</a>
+        <a class="btn" href="#resultados">Ver resultados</a>
+      </div>
+      <p class="muted">Sitio informativo de agencias oficiales. Las jugadas se realizan únicamente por canales y terminales habilitados.</p>
+    </div>
+    <div class="hero-side">
+      <div class="card">
+        <div class="muted">Dato destacado</div>
+        <h3 style="font-size:36px; margin:10px 0 4px;">1475 y 114</h3>
+        <div class="muted">Consultá por WhatsApp para recibir el Cocodato del día y novedades.</div>
+      </div>
+      <div class="grid" style="grid-template-columns:1fr 1fr;">
+        <div class="card">
+          <div class="muted">Números atrasados</div>
+          <div style="margin-top:8px;">
+            <span class="pill">85</span><span class="pill">27</span><span class="pill">41</span><span class="pill">63</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="muted">Tres cifras</div>
+          <div style="margin-top:8px;">
+            <span class="pill">475</span><span class="pill">114</span><span class="pill">241</span><span class="pill">727</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="results" id="resultados">
+  <div class="wrap">
+    <div style="display:flex; justify-content:space-between; gap:16px; align-items:end; margin-bottom:18px; flex-wrap:wrap;">
+      <div>
+        <div class="muted" style="text-transform:uppercase; letter-spacing:.15em; font-size:12px;">Hoy</div>
+        <h3 style="margin:6px 0 0; font-size:34px;">Resultados destacados</h3>
+      </div>
+      <a class="btn" href="https://wa.me/5492236903794?text=Hola!%20Quiero%20recibir%20los%20resultados%20de%20hoy.">Consultar resultados por WhatsApp</a>
+    </div>
+    <div class="results-grid">
+      <div class="card"><div class="muted">Primera</div><div style="font-size:42px; font-weight:800; margin-top:8px;">1475</div></div>
+      <div class="card"><div class="muted">Matutina</div><div style="font-size:42px; font-weight:800; margin-top:8px;">0114</div></div>
+      <div class="card"><div class="muted">Vespertina</div><div style="font-size:42px; font-weight:800; margin-top:8px;">—</div></div>
+      <div class="card"><div class="muted">Nocturna</div><div style="font-size:42px; font-weight:800; margin-top:8px;">—</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section wrap">
+  <div class="grid" style="grid-template-columns:repeat(3,1fr);">
+    <div class="card"><h4 style="margin:0 0 8px;">Estadísticas</h4><div class="muted">Números atrasados, salidores y combinaciones fuertes para atraer búsquedas en Google.</div></div>
+    <div class="card"><h4 style="margin:0 0 8px;">Sucursales</h4><div class="muted">Dirección, horarios, mapa y teléfono de cada agencia para captar clientes locales.</div></div>
+    <div class="card"><h4 style="margin:0 0 8px;">Cocodato</h4><div class="muted">Un gancho diario para que la gente vuelva, consulte y te escriba por WhatsApp.</div></div>
+  </div>
+</section>
+
+<section class="section wrap">
+  <div class="card">
+    <div style="display:flex; justify-content:space-between; gap:16px; align-items:end; margin-bottom:18px; flex-wrap:wrap;">
+      <div>
+        <div class="muted" style="text-transform:uppercase; letter-spacing:.15em; font-size:12px;">Ubicaciones</div>
+        <h3 style="margin:6px 0 0; font-size:34px;">Encontrá tu agencia más cercana</h3>
+      </div>
+      <div class="muted">Elegí la sucursal que te quede más cómoda.</div>
+    </div>
+    <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Córdoba%201909%2C%20Mar%20del%20Plata&t=&z=12&ie=UTF8&iwloc=&output=embed"></iframe>
+  </div>
+</section>
+
+<section class="section wrap" id="agencias">
+  <div class="agency-grid">
+    <div class="card">
+      <div class="muted">Agencia</div>
+      <h4 style="font-size:24px; margin:8px 0 4px;">Don Coco Córdoba</h4>
+      <div class="muted">Córdoba 1909</div>
+      <div class="cta">
+        <a class="btn dark" href="https://wa.me/5492236903794?text=Hola!%20Quiero%20recibir%20el%20Cocodato%20y%20los%20datos%20de%20hoy.">Escribir por WhatsApp</a>
+        <a class="btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Córdoba+1909,+Mar+del+Plata">Cómo llegar</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="muted">Agencia</div>
+      <h4 style="font-size:24px; margin:8px 0 4px;">Don Coco Luro</h4>
+      <div class="muted">Av. Luro 5825</div>
+      <div class="cta">
+        <a class="btn dark" href="https://wa.me/5492236903795?text=Hola!%20Quiero%20recibir%20el%20Cocodato%20y%20los%20datos%20de%20hoy.">Escribir por WhatsApp</a>
+        <a class="btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Av.+Luro+5825,+Mar+del+Plata">Cómo llegar</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="muted">Agencia</div>
+      <h4 style="font-size:24px; margin:8px 0 4px;">Don Coco Talcahuano</h4>
+      <div class="muted">Talcahuano 1500</div>
+      <div class="cta">
+        <a class="btn dark" href="https://wa.me/5492236903799?text=Hola!%20Quiero%20recibir%20el%20Cocodato%20y%20los%20datos%20de%20hoy.">Escribir por WhatsApp</a>
+        <a class="btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Talcahuano+1500,+Mar+del+Plata">Cómo llegar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap footer">
+  Agencias Don Coco · Mar del Plata
+</div>
+
+<div id="installBox" class="install-box">
+  Agencias Don Coco puede agregarse a la pantalla de inicio.
+  <button id="installBtn">Agregar</button>
+</div>
+
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => navigator.serviceWorker.register('/service-worker.js'));
+  }
+
+  let deferredPrompt;
+  const installBox = document.getElementById('installBox');
+  const installBtn = document.getElementById('installBtn');
+
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+    installBox.style.display = 'block';
+  });
+
+  installBtn?.addEventListener('click', async () => {
+    if (!deferredPrompt) return;
+    deferredPrompt.prompt();
+    await deferredPrompt.userChoice;
+    deferredPrompt = null;
+    installBox.style.display = 'none';
+  });
+</script>
+</body>
+</html>
